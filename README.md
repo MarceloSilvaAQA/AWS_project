@@ -1,6 +1,6 @@
 # AWS_project
 
-# RELATÓRIO DE IMPLEMENTAÇÃOO DE SERVIÇOS AWS
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
 
 Data: 17/04/2025
 Empresa: Abstergo Industries 
